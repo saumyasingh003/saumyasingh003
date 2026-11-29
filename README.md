@@ -43,7 +43,7 @@ I'm a Full Stack Developer passionate about building scalable, efficient, and us
 
 **Email:** [saumyasingh98982@gmail.com](mailto:saumyasingh98982@gmail.com)
 
-**Portfolio:** [Visit My Portfolio](https://portfolio-new-xi-beryl.vercel.app/)
+**Portfolio:** [Visit My Portfolio](https://saumya-singhs-portfolio.vercel.app/)
 
 ---
 
