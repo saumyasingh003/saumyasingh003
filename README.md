@@ -1,6 +1,6 @@
-# Saumya Singh
+# <p align="center">SAUMYA SINGH</p>
 
-### Full Stack Developer | MERN Stack | Next.js | Backend Engineering
+<h3 align="center">FULL STACK DEVELOPER | MERN STACK | NEXT.JS | BACKEND ENGINEERING</h3>
 
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=2F81F7&center=true&vCenter=true&width=850&lines=Full+Stack+Developer;MERN+%26+Next.js+Developer;Building+Scalable+Web+Applications;Backend+Engineering+%26+API+Development;Exploring+AI-Powered+Applications" alt="Typing SVG" />
@@ -23,57 +23,60 @@
   <a href="https://portfolio-new-xi-beryl.vercel.app/">
     <img src="https://img.shields.io/badge/Portfolio-Visit-111827?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
   </a>
+  <a href="https://github.com/saumyasingh003">
+    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
 </p>
 
 ---
 
-## About Me
+## ABOUT ME
 
-I'm a Full Stack Developer with a strong interest in building scalable, efficient, and user-centric web applications. I enjoy working across the stack, from designing intuitive frontend experiences to developing robust backend systems and APIs.
+I'm a Full Stack Developer passionate about building scalable, efficient, and user-focused web applications. I enjoy working across the stack, from creating intuitive frontend experiences to developing robust backend systems, APIs, and AI-powered applications.
 
 - B.Tech in Computer Science from Amity University Patna.
 - Experienced in building full-stack applications using MERN and Next.js.
 - Interested in backend engineering, REST API development, and system design.
-- Exploring AI integrations and intelligent application development.
-- Currently learning Docker, cloud technologies, and scalable backend architecture.
+- Exploring AI integrations and intelligent web applications.
+- Learning Docker, cloud technologies, and scalable backend architecture.
 - Focused on writing clean, maintainable, and production-ready code.
 
 **Email:** [saumyasingh98982@gmail.com](mailto:saumyasingh98982@gmail.com)
 
-**Portfolio:** [View Portfolio](https://portfolio-new-xi-beryl.vercel.app/)
+**Portfolio:** [Visit My Portfolio](https://portfolio-new-xi-beryl.vercel.app/)
 
 ---
 
-## Technical Skills
+## TECHNICAL SKILLS
 
 ### Programming Languages
 
 <p>
-  <img src="https://skillicons.dev/icons?i=js,ts,python,c,cpp" alt="Programming Languages" />
+  <img src="https://skillicons.dev/icons?i=js,ts,python,c,cpp" alt="JavaScript, TypeScript, Python, C and C++" />
 </p>
 
 ### Frontend Development
 
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind,bootstrap,redux" alt="Frontend Technologies" />
+  <img src="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind,bootstrap,redux" alt="HTML, CSS, React, Next.js, Tailwind, Bootstrap and Redux" />
 </p>
 
 ### Backend Development
 
 <p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi" alt="Backend Technologies" />
+  <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi" alt="Node.js, Express.js and FastAPI" />
 </p>
 
 ### Databases & ORM
 
 <p>
-  <img src="https://skillicons.dev/icons?i=mongodb,postgres,mysql,prisma" alt="Databases and ORM" />
+  <img src="https://skillicons.dev/icons?i=mongodb,postgres,mysql,prisma" alt="MongoDB, PostgreSQL, MySQL and Prisma" />
 </p>
 
 ### Developer Tools & Cloud
 
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,docker,postman,vercel,aws,vscode" alt="Developer Tools" />
+  <img src="https://skillicons.dev/icons?i=git,github,docker,postman,vercel,aws,vscode" alt="Git, GitHub, Docker, Postman, Vercel, AWS and VS Code" />
 </p>
 
 ### AI & Integrations
@@ -85,62 +88,62 @@ I'm a Full Stack Developer with a strong interest in building scalable, efficien
 
 ---
 
-## Featured Projects
+## FEATURED PROJECTS
 
-### 1. Vashudha — Carbon Footprint Tracker
+### 01. Vashudha — Carbon Footprint Tracker
 
-A full-stack sustainability platform designed to help users monitor carbon emissions, understand their environmental impact, and explore actionable sustainability insights.
+A full-stack sustainability platform designed to help users monitor carbon emissions, track environmental impact, and explore actionable sustainability insights.
 
-**Key Technologies:** Next.js, Node.js, MongoDB, Socket.IO, Gemini AI, Tailwind CSS.
+**Tech Stack:** Next.js, Node.js, MongoDB, Socket.IO, Gemini AI, Tailwind CSS.
 
 <p>
   <a href="https://carbon-footprint-tracker-mu.vercel.app/">
-    <img src="https://img.shields.io/badge/Live_Demo-2F81F7?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Demo" />
+    <img src="https://img.shields.io/badge/LIVE_DEMO-2F81F7?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Demo" />
   </a>
   <a href="https://github.com/saumyasingh003/Carbon-Footprint-Tracker">
-    <img src="https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Source Code" />
+    <img src="https://img.shields.io/badge/SOURCE_CODE-181717?style=for-the-badge&logo=github&logoColor=white" alt="Source Code" />
   </a>
 </p>
 
-### 2. Career-Mind — AI Career Coaching Platform
+### 02. Career-Mind — AI Career Coaching Platform
 
-An AI-powered career development platform that helps users build professional resumes, generate ATS-friendly content, create personalized cover letters, and explore career assessments.
+An AI-powered career development platform featuring professional resume building, ATS-friendly formatting, AI-generated cover letters, and career assessments.
 
-**Key Technologies:** Next.js, TypeScript, PostgreSQL, Prisma, Clerk, Gemini AI.
+**Tech Stack:** Next.js, TypeScript, PostgreSQL, Prisma, Clerk, Gemini AI.
 
 <p>
   <a href="https://career-mind.vercel.app/">
-    <img src="https://img.shields.io/badge/Live_Demo-2F81F7?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Demo" />
+    <img src="https://img.shields.io/badge/LIVE_DEMO-2F81F7?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Demo" />
   </a>
 </p>
 
-### 3. Zora — Project Management Platform
+### 03. Zora — Project Management Platform
 
 A Jira-inspired project management application designed to organize projects, manage tasks, and streamline workflows through an intuitive Kanban-based interface.
 
-**Key Technologies:** Next.js, TypeScript, React, Tailwind CSS.
+**Tech Stack:** Next.js, TypeScript, React, Tailwind CSS.
 
 <p>
   <a href="https://zora-two.vercel.app/">
-    <img src="https://img.shields.io/badge/Live_Demo-2F81F7?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Demo" />
+    <img src="https://img.shields.io/badge/LIVE_DEMO-2F81F7?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Demo" />
   </a>
 </p>
 
-### 4. AutoMentor — AI Meeting Assistant
+### 04. AutoMentor — AI Meeting Assistant
 
-An AI-powered meeting assistant that leverages speech recognition and AI integration to process meeting conversations and generate useful summaries.
+An AI-powered meeting assistant that uses speech recognition and AI integration to process meeting conversations and generate useful summaries.
 
-**Key Technologies:** Next.js, OpenAI Whisper, AI Integration.
+**Tech Stack:** Next.js, OpenAI Whisper, AI Integration.
 
 <p>
   <a href="https://automentor-three.vercel.app/">
-    <img src="https://img.shields.io/badge/Live_Demo-2F81F7?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Demo" />
+    <img src="https://img.shields.io/badge/LIVE_DEMO-2F81F7?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Demo" />
   </a>
 </p>
 
 ---
 
-## GitHub Analytics
+## GITHUB ANALYTICS
 
 <p align="center">
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=saumyasingh003&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Statistics" />
@@ -153,25 +156,9 @@ An AI-powered meeting assistant that leverages speech recognition and AI integra
 
 ---
 
-## Contribution Activity
+## CURRENTLY EXPLORING
 
-<p align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=saumyasingh003&theme=tokyo-night&hide_border=true" alt="GitHub Contribution Graph" />
-</p>
-
----
-
-## GitHub Achievements
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=saumyasingh003&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&row=1" alt="GitHub Trophies" />
-</p>
-
----
-
-## Currently Exploring
-
-- Advanced Backend Development with Python and FastAPI.
+- Advanced Python Backend Development with FastAPI.
 - System Design — High-Level Design (HLD) and Low-Level Design (LLD).
 - Docker, Cloud Computing, and Deployment Architecture.
 - Backend Performance Optimization and Scalability.
@@ -179,19 +166,19 @@ An AI-powered meeting assistant that leverages speech recognition and AI integra
 
 ---
 
-## Let's Connect
+## LET'S CONNECT
 
 I'm always interested in connecting with developers, collaborating on interesting projects, and exploring opportunities to build impactful products.
 
 <p align="center">
-  <a href="https://github.com/saumyasingh003">GitHub</a> •
-  <a href="https://www.linkedin.com/in/saumyasingh003/">LinkedIn</a> •
-  <a href="https://portfolio-new-xi-beryl.vercel.app/">Portfolio</a> •
+  <a href="https://github.com/saumyasingh003">GitHub</a> &nbsp; • &nbsp;
+  <a href="https://www.linkedin.com/in/saumyasingh003/">LinkedIn</a> &nbsp; • &nbsp;
+  <a href="https://portfolio-new-xi-beryl.vercel.app/">Portfolio</a> &nbsp; • &nbsp;
   <a href="mailto:saumyasingh98982@gmail.com">Email</a>
 </p>
 
 <p align="center">
-  <i>"Great software is built with curiosity, thoughtful engineering, and continuous learning."</i>
+  <i>"Build with purpose. Engineer with precision. Keep learning."</i>
 </p>
 
 <p align="center">
